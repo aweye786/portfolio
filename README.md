@@ -8,7 +8,7 @@ A personal portfolio website with three projects I built using HTML, CSS and Jav
 
 | Project | What it is | Skills shown |
 |---|---|---|
-| **Square Pac-Man** (`games/pacman.html`) | Pac-Man where the hero is a square. 4 different glowing mazes, 4 ghosts with different behaviour, bonus fruit, sound, Easy mode. | JavaScript, Canvas, game loop, path-finding (BFS), level design, Web Audio |
+| **Square Pac-Man** (`games/pacman.html`) | Pac-Man where the hero is a square, with arcade-accurate ghost AI, 4 glowing mazes, the arcade's 8 bonus fruits, extra life at 10,000, and an AI View (press V) showing each ghost's target. | JavaScript, Canvas, game AI, reverse-engineered arcade rules, data-driven speed tables, Web Audio |
 | **Turbo Racer 3D** (`games/racer.html`) | Arcade racer with a 3D-perspective road and 4 themed tracks (meadow, desert, neon night, snow), traffic and turbo stars. | Perspective maths, Canvas, theming, lighting effects, input handling, touch controls |
 | **Job Application Tracker** (`projects/job-tracker/`) | A board for tracking job applications, with follow-up reminders and CSV export. | HTML/CSS, DOM, localStorage, responsive design |
 
@@ -37,6 +37,13 @@ games/pacman.html             Square Pac-Man
 games/racer.html              Turbo Racer 3D
 projects/job-tracker/         Job Application Tracker
 ```
+
+## Credits
+
+Square Pac-Man's ghost behaviour follows the original 1980 arcade rules as documented by
+[The Pac-Man Dossier](https://www.gamedeveloper.com/design/the-pac-man-dossier) (Jamey Pittman) and studied in the
+open-source remake [masonicGIT/pacman](https://github.com/masonicGIT/pacman), whose Learn Mode inspired the AI View.
+No code was copied; the rules were re-implemented from scratch.
 
 ## Contact
 
