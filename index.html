@@ -3,8 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Portfolio</title>
-<meta name="description" content="Portfolio of projects: browser games and a job application tracker, built with HTML, CSS and JavaScript.">
+<title>Kader Aweye · Junior web developer</title>
+<meta name="description" content="Kader Aweye, junior web developer. Saaxiib, browser games and a job application tracker, built with JavaScript.">
+<meta property="og:title" content="Kader Aweye · Junior web developer">
+<meta property="og:description" content="Saaxiib, browser games and a job application tracker, built with JavaScript.">
+<meta property="og:image" content="https://aweye786.github.io/portfolio/images/pacman.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='18' font-weight='700' text-anchor='middle' fill='%23fff'%3EK%3C/text%3E%3C/svg%3E">
 <style>
   :root { --bg: #f7f8fc; --card: #ffffff; --text: #1b2036; --muted: #5d647f; --accent: #4f46e5; --accent-2: #e8222a; --border: #e3e6f2; }
   @media (prefers-color-scheme: dark) {
@@ -31,10 +35,11 @@
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
   .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; transition: transform .15s, box-shadow .15s; }
   .card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(40, 40, 120, .18); }
-  .thumb { height: 150px; display: flex; align-items: center; justify-content: center; font-size: 64px; }
-  .t-pac { background: linear-gradient(135deg, #0a0d3a, #2a3bff); }
-  .t-race { background: linear-gradient(135deg, #2f8dff, #cdeeff 60%, #3dbb4f); }
-  .t-track { background: linear-gradient(135deg, #4f46e5, #7c3aed); }
+  .thumb { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
+  .feature { margin-bottom: 22px; }
+  .feature .thumb { aspect-ratio: 16 / 9; }
+  @media (max-width: 760px) { .feature .thumb { aspect-ratio: 4 / 3; object-position: left top; } }
+  .note { font-size: 15px; }
   .card .body { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
   .card h3 { margin: 0; font-size: 21px; }
   .card p { margin: 0; color: var(--muted); }
@@ -48,20 +53,22 @@
   .box { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 22px; }
   .box h3 { margin-top: 0; }
   footer { padding: 40px 0 60px; color: var(--muted); text-align: center; border-top: 1px solid var(--border); margin-top: 30px; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .card { transition: none; } }
 </style>
 </head>
 <body>
 <nav>
   <div class="wrap">
-    <strong>&lt;/&gt; aweye786</strong>
+    <strong>Kader Aweye</strong>
     <div><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div>
   </div>
 </nav>
 
 <header class="hero">
   <div class="wrap">
-    <h1>Hi, I'm aweye786.<br>I build things for the web.</h1>
-    <p>I'm a beginner developer learning HTML, CSS and JavaScript by making real, working projects &mdash; games and tools you can try right now.</p>
+    <h1>Hi, I'm Kader.<br>I build things for the web.</h1>
+    <p>I'm a junior developer looking for a first software role. I make working projects: an app for meeting up in London, and games and tools you can try right now.</p>
     <a class="btn" href="#projects">See my projects</a>
     <a class="btn ghost" href="#contact">Get in touch</a>
   </div>
@@ -70,10 +77,24 @@
 <section id="projects">
   <div class="wrap">
     <h2>Projects</h2>
+    <article class="card feature">
+      <img class="thumb" src="images/saaxiib.jpg" width="1420" height="999" alt="Three Saaxiib screens: a small group plan, finding a time together, and a weekly circle">
+      <div class="body">
+        <h3>Saaxiib <span class="note">(in progress)</span></h3>
+        <p>An app being built to help Londoners find people to do real things with, like football, a walk or tea. Made with Muslim Londoners in mind. Everyone is welcome. Saaxiib means friend in Somali.</p>
+        <div class="tags"><span>JavaScript</span><span>Node.js</span><span>SQLite</span><span>React Native</span><span>Automated tests</span></div>
+        <ul>
+          <li>Accounts, small group plans, group chat, weekly circles, and blocking and reporting</li>
+          <li>The place to meet is shown only to people who have joined the plan</li>
+        </ul>
+        <p class="note">It isn't open to members yet, and the code is private for now. I'm happy to show it on a call. The people in the pictures are made up.</p>
+      </div>
+    </article>
+
     <div class="grid">
 
       <article class="card">
-        <div class="thumb t-pac">🟨</div>
+        <img class="thumb" src="images/pacman.jpg" width="960" height="601" loading="lazy" alt="Square Pac-Man being played, with lines showing where each ghost is heading">
         <div class="body">
           <h3>Square Pac-Man</h3>
           <p>A Pac-Man game where the hero is a square, with ghost AI rebuilt from the reverse-engineered 1980 arcade rules. Four glowing mazes, the arcade's bonus fruit, sound, an Easy mode and an &ldquo;AI View&rdquo; that shows what every ghost is thinking.</p>
@@ -82,12 +103,12 @@
             <li>Arcade-accurate ghost targeting, scatter/chase timers, speed tables and &ldquo;Cruise Elroy&rdquo;</li><li>Press V for AI View: each ghost&rsquo;s target tile drawn live</li>
             <li>Smooth movement on a tile grid, sound made in code</li>
           </ul>
-          <div class="links"><a href="games/pacman.html">&#9654; Play</a><a href="https://github.com/aweye786/portfolio" >Code</a></div>
+          <div class="links"><a href="games/pacman.html">&#9654; Play</a><a href="https://github.com/aweye786/portfolio/blob/main/games/pacman.html">Code</a></div>
         </div>
       </article>
 
       <article class="card">
-        <div class="thumb t-race">🏎️</div>
+        <img class="thumb" src="images/racer.jpg" width="960" height="533" loading="lazy" alt="A red car on a meadow track, about to collect a turbo star">
         <div class="body">
           <h3>Turbo Racer 3D</h3>
           <p>An arcade racing game with four tracks &mdash; meadow, desert sunset, neon night and snowy peaks &mdash; each with its own scenery, weather and layout. Dodge traffic and grab stars for a turbo boost.</p>
@@ -96,12 +117,12 @@
             <li>3D perspective maths projects the road onto a 2D screen; night lighting and snow are drawn in code</li>
             <li>Works with keyboard and on-screen touch buttons</li>
           </ul>
-          <div class="links"><a href="games/racer.html">&#9654; Play</a><a href="https://github.com/aweye786/portfolio" >Code</a></div>
+          <div class="links"><a href="games/racer.html">&#9654; Play</a><a href="https://github.com/aweye786/portfolio/blob/main/games/racer.html">Code</a></div>
         </div>
       </article>
 
       <article class="card">
-        <div class="thumb t-track">📋</div>
+        <img class="thumb" src="images/job-tracker.jpg" width="960" height="553" loading="lazy" alt="Job applications sorted into Applied, Interviewing, Offer and Rejected">
         <div class="body">
           <h3>Job Application Tracker</h3>
           <p>A tidy board to keep track of every job I apply for: Applied, Interviewing, Offer, Rejected &mdash; with follow-up reminders and CSV export.</p>
@@ -110,7 +131,7 @@
             <li>Data is saved in the browser, so nothing is lost on refresh</li>
             <li>Responsive layout that works on phones</li>
           </ul>
-          <div class="links"><a href="projects/job-tracker/index.html">&#9654; Open</a><a href="https://github.com/aweye786/portfolio" >Code</a></div>
+          <div class="links"><a href="projects/job-tracker/index.html">&#9654; Open</a><a href="https://github.com/aweye786/portfolio/blob/main/projects/job-tracker/index.html">Code</a></div>
         </div>
       </article>
 
@@ -122,8 +143,8 @@
   <div class="wrap about">
     <div class="box">
       <h3>About me</h3>
-      <p>I'm a beginner developer learning to code by building things I enjoy: games and useful tools. I'm looking for an entry-level or internship role where I can keep learning and building real projects.</p>
-      <p>These projects were built with the help of an AI assistant (Claude). I'm studying how each one works &mdash; reading the code, changing it, and breaking it on purpose to learn.</p>
+      <p>I'm a junior developer learning by building things I enjoy: apps, games and useful tools. I'm looking for an entry-level or internship role where I can keep learning and building real projects.</p>
+      <p>I build with Claude, an AI assistant. I decide what to make and what &ldquo;done&rdquo; means, and Claude writes much of the code. I study how each project works by reading the code, changing it, and breaking it on purpose.</p>
     </div>
     <div class="box">
       <h3>Skills</h3>
@@ -142,7 +163,7 @@
 </section>
 
 <footer>
-  <div class="wrap">&copy; <span id="yr"></span> aweye786 &middot; Built with HTML, CSS and JavaScript</div>
+  <div class="wrap">&copy; <span id="yr"></span> Kader Aweye &middot; Built with HTML, CSS and JavaScript</div>
 </footer>
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
