@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saaxiib · Kader Aweye</title>
+<meta name="description" content="Saaxiib helps Londoners find people to do real things with. Screens, a film of the iPhone app and how it is built.">
+<meta property="og:title" content="Saaxiib · Kader Aweye">
+<meta property="og:description" content="An app that helps Londoners find people to do real things with.">
+<meta property="og:image" content="https://aweye786.github.io/portfolio/images/saaxiib.jpg">
+<style>
+  :root { --bg: #f4f8ff; --card: #ffffff; --text: #0b1030; --muted: #4f5878; --accent: #054dfa; --border: #dbe5f8; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1020; --card: #151b33; --text: #eef2ff; --muted: #a9b3d6; --accent: #8db0ff; --border: #263056; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; line-height: 1.6; }
+  a { color: var(--accent); }
+  a:focus-visible, video:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  .back { display: inline-block; padding: 18px 0; font-weight: 600; text-decoration: none; }
+  header h1 { font-size: clamp(36px, 7vw, 60px); line-height: 1.1; margin: 16px 0; }
+  header p { font-size: 20px; color: var(--muted); max-width: 640px; margin: 0 0 14px; }
+  .status { font-size: 16px; }
+  section { padding: 36px 0; }
+  h2 { font-size: 28px; margin: 0 0 8px; }
+  .lead { color: var(--muted); margin: 0 0 24px; max-width: 640px; }
+  .screens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 24px; }
+  figure { margin: 0; }
+  figure img, .films video { display: block; width: 100%; height: auto; border-radius: 26px; border: 1px solid var(--border); background: #e9f1ff; }
+  figcaption { margin-top: 10px; color: var(--muted); font-size: 15px; }
+  figcaption strong { display: block; color: var(--text); font-size: 17px; }
+  .films { display: grid; grid-template-columns: 1fr 1.75fr; gap: 32px; align-items: start; }
+  .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .fact { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 20px; }
+  .fact h3 { margin: 0 0 6px; font-size: 18px; }
+  .fact p { margin: 0; color: var(--muted); }
+  footer { padding: 28px 0 56px; color: var(--muted); font-size: 15px; }
+  @media (max-width: 760px) { .screens { grid-template-columns: repeat(2, 1fr); gap: 24px 14px; } figure img { border-radius: 18px; } .films, .facts { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../index.html">&larr; Back to portfolio</a>
+  <header>
+    <h1>Saaxiib</h1>
+    <p>Saaxiib helps Londoners find people to do real things with, like football, a walk or tea. Made with Muslim Londoners in mind. Everyone is welcome. Saaxiib means friend in Somali.</p>
+    <p class="status">In progress. It isn't open to members yet, and everyone you see here is made up.</p>
+  </header>
+</div>
+
+<main class="wrap">
+  <section>
+    <h2>The app</h2>
+    <p class="lead">Screens from version 0.8.200 of the website, on a phone-sized screen.</p>
+    <div class="screens">
+      <figure><img src="explore.jpg" width="780" height="1688" alt="Explore: say what you are up for, where and when"><figcaption><strong>Find something to do</strong>Say what you're up for, or browse ideas around London.</figcaption></figure>
+      <figure><img src="plan.jpg" width="780" height="1688" alt="A plan called Tea and a catch-up, with its time and meeting point"><figcaption><strong>Join a small group</strong>The meeting point shows only once you've joined.</figcaption></figure>
+      <figure><img src="chat.jpg" width="780" height="1688" alt="A group chat about the plan"><figcaption><strong>Sort it out together</strong>Each plan has its own chat.</figcaption></figure>
+      <figure><img src="arriving.jpg" width="780" height="1688" loading="lazy" alt="Buttons to say On my way, Running late or I'm here"><figcaption><strong>Turn up</strong>A tap says you're on your way. It never shares your location.</figcaption></figure>
+      <figure><img src="circles.jpg" width="780" height="1688" loading="lazy" alt="An invitation to a weekly board games circle"><figcaption><strong>Make it weekly</strong>A plan that went well can become a weekly circle.</figcaption></figure>
+      <figure><img src="timeline.jpg" width="780" height="1688" loading="lazy" alt="Posts from people in the same plans"><figcaption><strong>Keep in touch</strong>Posts are only for people in the same plan or circle.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>See it move</h2>
+    <div class="films" style="margin-top:20px">
+      <figure><video controls playsinline preload="none" poster="iphone.jpg" width="660" height="1434" aria-label="The Saaxiib iPhone app in Apple's simulator"><source src="iphone.mp4" type="video/mp4"></video><figcaption><strong>The iPhone app</strong>Joining, making a plan and chatting in Apple's iPhone simulator. A script does the tapping. Shown four times faster, no sound, 55 seconds.</figcaption></figure>
+      <figure><video controls playsinline preload="none" poster="advert.jpg" width="864" height="1080" aria-label="A short advert for Saaxiib, with music"><source src="advert.mp4" type="video/mp4"></video><figcaption><strong>The advert</strong>From &ldquo;we should play football soon&rdquo; to a day and a time. Has music, 18 seconds.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <p class="lead">JavaScript, Node.js and SQLite, with a React Native app for iPhone.</p>
+    <div class="facts">
+      <div class="fact"><h3>Two people, one last place</h3><p>The database counts who is going in the same step that adds someone, so two people can't both take the last place.</p></div>
+      <div class="fact"><h3>Private meeting points</h3><p>The server sends the meeting point only to people who have joined. The screen doesn't hide it, because it never receives it.</p></div>
+      <div class="fact"><h3>Finding a shared time</h3><p>When three people pick the same activity and time, each can suggest a plan. Nobody is told who the others are.</p></div>
+      <div class="fact"><h3>Tested as people would use it</h3><p>Automated tests run on every change. In one of them, made-up people use the real server for two weeks on a clock that jumps ahead.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Who made it</h2>
+    <p class="lead">I decide what to build, the rules it follows and what gets released. Claude, an AI assistant, writes most of the code. The code is private for now, and I'm happy to show it on a call: <a href="mailto:kaderaweye@gmail.com">kaderaweye@gmail.com</a>.</p>
+  </section>
+</main>
+<footer><div class="wrap">The photos in the app and the advert are AI-generated.</div></footer>
+</body>
+</html>
