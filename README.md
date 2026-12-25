@@ -1,8 +1,10 @@
-# My Portfolio
+# Kader Aweye: portfolio
 
-A personal portfolio website with three projects I built using HTML, CSS and JavaScript. No frameworks, no installs: open `index.html` and everything works.
+My portfolio website, with three projects you can open and try, built with HTML, CSS and JavaScript. No frameworks, no installs: open `index.html` and everything works.
 
 **Live site:** https://aweye786.github.io/portfolio/
+
+![Square Pac-Man with AI View on](images/pacman.jpg)
 
 ## Projects
 
@@ -12,6 +14,10 @@ A personal portfolio website with three projects I built using HTML, CSS and Jav
 | **Turbo Racer 3D** (`games/racer.html`) | Arcade racer with a 3D-perspective road and 4 themed tracks (meadow, desert, neon night, snow), traffic and turbo stars. | Perspective maths, Canvas, theming, lighting effects, input handling, touch controls |
 | **Job Application Tracker** (`projects/job-tracker/`) | A board for tracking job applications, with follow-up reminders and CSV export. | HTML/CSS, DOM, localStorage, responsive design |
 
+## Also building: Saaxiib
+
+An app being built to help Londoners find people to do real things with, like football, a walk or tea. Made with Muslim Londoners in mind. Everyone is welcome. It uses JavaScript, Node.js and SQLite, with a React Native app for iPhone. It isn't open yet and its code is private for now. I'm happy to show it on a call.
+
 ## Run it locally
 
 1. Download or clone this repository.
@@ -19,7 +25,6 @@ A personal portfolio website with three projects I built using HTML, CSS and Jav
 
 ## What I learned
 
-<!-- Edit this section in your own words - it's the most valuable part for employers. -->
 - How a game loop works: update, then draw, 60 times a second
 - How to store data in the browser with `localStorage`
 - How to make a page work on both desktop and phone
@@ -27,7 +32,7 @@ A personal portfolio website with three projects I built using HTML, CSS and Jav
 
 ## A note on how this was built
 
-These projects were built with the help of an AI assistant (Claude). I use them to learn: I read the code, change things, and fix what I break. I'm happy to explain how any part works.
+I build with Claude, an AI assistant. I decide what to make and what "done" means, and Claude writes much of the code. I use the projects to learn: I read the code, change things, and fix what I break. I'm happy to explain how any part works.
 
 ## Project structure
 
@@ -36,6 +41,7 @@ index.html                    Portfolio home page
 games/pacman.html             Square Pac-Man
 games/racer.html              Turbo Racer 3D
 projects/job-tracker/         Job Application Tracker
+images/                       Screenshots
 ```
 
 ## Credits
